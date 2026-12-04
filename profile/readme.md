@@ -32,8 +32,8 @@ ConvertAPI is a REST API that converts Word, Excel, PowerPoint, HTML and image f
 ## Integrations
 
 - [convertapi-integration-n8n](https://github.com/ConvertAPI/convertapi-integration-n8n): ConvertAPI node for n8n.
-- [convertapi-dify](https://github.com/ConvertAPI/convertapi-dify): ConvertAPI plugin for Dify.
-- [convertapi-haystack](https://github.com/ConvertAPI/convertapi-haystack): ConvertAPI converters for Haystack.
+- [convertapi-integration-dify](https://github.com/ConvertAPI/convertapi-integration-dify): ConvertAPI plugin for Dify.
+- [convertapi-integration-haystack](https://github.com/ConvertAPI/convertapi-integration-haystack): ConvertAPI converters for Haystack.
 - [convertapi-integration-bubble.io](https://github.com/ConvertAPI/convertapi-integration-bubble.io): ConvertAPI plugin for Bubble.
 
 Zapier, Make and other no-code platforms: see [no-code integrations](https://www.convertapi.com/integrations/no-code).
